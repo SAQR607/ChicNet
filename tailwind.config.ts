@@ -81,6 +81,10 @@ export default {
           busy: "rgb(239 68 68)",
           offline: "rgb(156 163 175)",
         },
+        "rose-gold": {
+          DEFAULT: "hsl(var(--rose-gold) / <alpha-value>)",
+          foreground: "hsl(var(--rose-gold-foreground) / <alpha-value>)",
+        },
       },
       fontFamily: {
         sans: ["var(--font-sans)"],
